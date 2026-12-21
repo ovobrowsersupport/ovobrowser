@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/assets/ovobrowser-banner.png" width="640" alt="Ovobrowser">
+  <img src="docs/assets/ovobrowser_banner.png" width="640" alt="Ovobrowser">
 </p>
 
 <p align="center">
